@@ -13,7 +13,7 @@ You can select examples in the sidebar or search for them by typing a search ter
 
 You can also use the GTK Inspector, available from the menu on the top right, to poke at the running demos, and see how they are put together.
 
-GTK Demo has some command line options
+GTK Demo has some command line options:
 
     * (gtk4-demo:gtk4-demo "-h")
     Anwendungsoptionen:
@@ -41,7 +41,7 @@ Get a list of all examples from the Lisp prompt with:
       CREATE-MESSAGE-DIALOG-SIMPLE
       ...
 
-You can run a single example from the Lips prompt with the "-r" option:
+You can run a single example from the Lisp prompt with the "-r" option:
 
     * (gtk4-demo:gtk4-demo "-r" "do-css-accordion")
 
