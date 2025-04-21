@@ -81,7 +81,7 @@ This resource file is automatically created by the
 `glib-sys:check-and-create-resources` function, that is part of the
 `cl-cffi-glib` library.
 
-## TESTSUITE
+## Testsuite
 
 The `cl-cffi-gtk4` library comes with a testsuite. The testsuite can be
 performed with
