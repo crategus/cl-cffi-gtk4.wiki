@@ -40,8 +40,6 @@ This is the complete source code for the example:
   ;; Run the application
   (g:application-run app argv)))
 ```
-[`g:application-flags`](https://crategus.com/books/cl-cffi-gtk4/pages/gio_sym_application-flags.html)
-
 First, a [`gtk:application`](https://crategus.com/books/cl-cffi-gtk4/pages/gtk_class_application.html) object is created with `make-instance` and initialized using class properties. The `application-id` property sets the application identifier to `com.crategus.application-simple`. The `flags` property is set to the `:default-flags` value from the
 [`g:application-flags`](https://crategus.com/books/cl-cffi-gtk4/pages/gio_sym_application-flags.html) flags. Note that both properties are inherited from the [`g:application`](https://crategus.com/books/cl-cffi-gtk4/pages/gio_class_application.html) parent class.
 
