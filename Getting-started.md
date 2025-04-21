@@ -29,7 +29,6 @@ This is the complete source code for the example:
     ;; Connect signal "activate" to the application
     (g:signal-connect app "activate"
         (lambda (application)
-          (g:application-hold application)
           ;; Create an application window
           (let ((window (make-instance 'gtk:application-window
                                        :application application
@@ -37,8 +36,7 @@ This is the complete source code for the example:
                                        :default-width 480
                                        :default-height 300)))
             ;; Present the application window
-            (gtk:window-present window)
-            (g:application-release application))))
+            (gtk:window-present window))))
   ;; Run the application
   (g:application-run app argv)))
 ```
