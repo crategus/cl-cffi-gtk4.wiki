@@ -1,12 +1,12 @@
 ## GtkLabel
 
-The gtk:label [`gtk:label`](https://crategus.com/books/cl-cffi-gtk4/pages/gtk_class_label.html) widget displays a small amount of text. As the name implies, most labels are used to label another widget such as a [`gtk:button`](https://crategus.com/books/cl-cffi-gtk4/pages/gtk_class_button.html) widget.
+The [`gtk:label`](https://crategus.com/books/cl-cffi-gtk4/pages/gtk_class_label.html) widget displays a small amount of text. As the name implies, most labels are used to label another widget such as a [`gtk:button`](https://crategus.com/books/cl-cffi-gtk4/pages/gtk_class_button.html) widget.
 
 ### Various Label
 
-![Various Label](https://github.com/crategus/cl-cffi-gtk4/blob/master/doc/figures/gtk-label-various.png)
-
 Labels may contain mnemonics and can be made selectable. Selectable labels allow the user to copy the label contents to the clipboard. To make it easy to format text in a label, changing colors, fonts, and so on, label text can be provided in a simple markup format.  
+
+![Various Label](https://github.com/crategus/cl-cffi-gtk4/blob/master/doc/figures/gtk-label-various.png)
 
 A label can contain any number of paragraphs, but will have performance problems if it contains more than a small number. Paragraphs are separated by newlines or other paragraph separators understood by Pango.  
 
@@ -121,10 +121,10 @@ Last updated: 2025-08-29
 
 ### Label with Pango Attributes and a Pango Tab Array
 
-![Label with Pango Attributes](https://github.com/crategus/cl-cffi-gtk4/blob/master/doc/figures/gtk-label-attributes.png)
-
 This example demonstrates how to use Pango attributes to style the text of a label. The attributes are created with the [`pango:attribute-new`](https://crategus.com/books/cl-cffi-gtk4/pages/pango_fun_attribute-new.html) function, added to a Pango attribute list with the
 [`pango:attr-list-insert`](https://crategus.com/books/cl-cffi-gtk4/pages/pango_fun_attr-list-insert.html) function and set on the label with the [`gtk:label-attributes`](https://crategus.com/books/cl-cffi-gtk4/pages/gtk_fun_label-attributes.html) function.
+
+![Label with Pango Attributes](https://github.com/crategus/cl-cffi-gtk4/blob/master/doc/figures/gtk-label-attributes.png)
   
 The second label uses a Pango tab array to format a 3x3 table with aligned entries. The Pango tab array is created with the [`pango:tab-array-new-with-positions`](https://crategus.com/books/cl-cffi-gtk4/pages/pango_fun_tab-array-new-with-positions.html) function and set on the label with the [`gtk:label-tabs`](https://crategus.com/books/cl-cffi-gtk4/pages/gtk_fun_label-tabs.html) function.
 
